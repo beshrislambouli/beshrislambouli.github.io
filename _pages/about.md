@@ -6,7 +6,7 @@ subtitle:
 
 profile:
   align: right
-  image: headshot.jpeg
+  image: IslamBouli_Beshr_headshot.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>beshr [at] mit [dot] edu</p>
